@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useCallback } from 'react';
 import './ProjectsSection.css';
 
-function ProjectsSection({ projects, showFilters = false, showSearch = false }) {
+function ProjectsSection({ experience, projects, showFilters = false, showSearch = false }) {
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchTerm, setSearchTerm] = useState('');
   
@@ -88,6 +88,21 @@ function ProjectsSection({ projects, showFilters = false, showSearch = false }) 
   return (
     <section className="section" id="projects" aria-label="Projects Section">
       <div className="container">
+        {experience && (
+          <section id="experience" className="mb-5" aria-label="Experience">
+            <h2 className="section-title">Experience</h2>
+            <article className="panel project-panel">
+              <div className="project-head"><h3>{experience.title}</h3></div>
+              <p className="impact">{experience.impact}</p>
+              <ul>
+                {experience.points.map(point => <li key={point}>{point}</li>)}
+              </ul>
+              <div className="project-tech-stack">
+                {experience.techStack.map(tech => <span key={tech} className="tech-tag">{tech}</span>)}
+              </div>
+            </article>
+          </section>
+        )}
         <h2 className="section-title">Featured Projects</h2>
         
         {/* Search Input */}

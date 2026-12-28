@@ -14,6 +14,7 @@ import {
   hero,
   summary,
   skillGroups,
+  experience,
   projects,
   blogs,
   education,
@@ -55,7 +56,7 @@ function App() {
           <>
             <AboutSection summary={summary} />
             <SkillsSection skillGroups={skillGroups} />
-            <ProjectsSection projects={projects} />
+            <ProjectsSection experience={experience} projects={projects} />
             <BlogsSection blogs={blogs} />
             <EducationSection education={education} showHonors />
             <AchievementsSection achievements={achievements} />

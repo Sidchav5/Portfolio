@@ -1,53 +1,72 @@
 Siddhesh Chavan
-# csiddhesh768@gmail.com |  +91 8459861918 | Pune, Maharashtra | ï LinkedIn | § GitHub
+csiddhesh768@gmail.com (mailto:csiddhesh768@gmail.com) · +91 8459861918 (tel:+918459861918) · Pune, Maharashtra · LinkedIn (https://linkedin.com/in/siddhesh-chavan-1b2b2727a) · GitHub (https://github.com/Sidchav5)
+
 Professional Summary
-AI & Data Science undergraduate specializing in intelligent system design and full-stack development. Built
-production-ready applications integrating machine learning models, real-time APIs, and secure authentication across
-legal tech, inventory management, and mobility domains. Strong foundation in data structures, algorithms, and modern
-web architectures. Proven leadership as President of Speaker’s Club, managing cross-functional teams and
-institute-level events. Eager to apply technical expertise and strategic thinking in data-driven organizations.
-Technical Skills
-Languages: Java, Python, C, C++, JavaScript Databases: MySQL, SQLite, MongoDB, Firebase
-Web: React, Flask, Node.js, React Native, HTML, CSS Tools: Git, GitHub, PowerBI, Railway
-AI/NLP: Transformers, BERT, Hugging Face, NLTK Machine Learning: Regression, XGBoost, Random Forest,
-SVM
-Gen-AI & APIs: Gemini, Groq, Google APIs, LangFlow CP Platforms: LeetCode, Codeforces, CodeChef, GFG
-Projects
-AI-Powered Legal Contract Clause Analysis & Community Platform
-• Automated contract review workflows using LegalBERT and MNLI ensemble models, reducing manual review time by 30–40%.
-• Implemented clause-level legal risk classification using context-aware transformer models.
-• Built Gemini LLM-powered contract generation with JWT-secured RBAC system.
-• Developed RESTful Flask APIs with React frontend and community discussion forum.
-Smart Warehouse & Retail Inventory Management System
-• Architected a multi-role inventory platform for consumers, retail stores, and warehouse managers.
-• Implemented real-time stock allocation across online and offline sales channels.
-• Developed freshness-based inventory tracking with predictive restocking insights.
-• Built scalable Flask APIs with MySQL optimization for high-volume transactions.
-SoberFolks – On-Demand Designated Driver Platform
-• Built cross-platform mobile application for on-demand designated driver booking.
-• Engineered geohash-based spatial indexing for sub-second driver–rider matching.
-• Integrated Google Maps APIs for routing, ETA, and fare estimation.
-• Developed secure Node.js backend with JWT authentication and session management.
-Constitution AI Platform – Legal Education & Engagement Tool
-• Developed AI-powered platform democratizing access to Indian Constitutional knowledge.
-• Built Gemini LLM chatbot using Retrieval-Augmented Generation (RAG).
-• Implemented interactive quizzes with difficulty progression and live leaderboards.
+AI & Data Science undergraduate with a 9.33 CGPA and hands-on experience in software engineering, distributed systems, computer vision, and intelligent automation.
+
 Education
-B.Tech in Artificial Intelligence & Data Science 2023–2027
-Vishwakarma Institute of Technology, Pune CGPA: 9.26/10
-Experience & Achievements
-Leadership Experience Achievements & Certifications
-• President- Speaker’s Club, VIT Pune(2025–Present)
-• Led 40+ members; organized institute-level leadership and
-technical events.
-• Execution Lead - Speaker’s Club (2024–2025)
-• Coordinated cross-functional teams for large-scale events.
-• Finalist – UBS Campus Hackathon 2025
-• Finalist – GeekVishwa 2.0 (VIIT Pune)
-• Introduction to AI – LinkedIn Learning
-• Python Quick Start – LinkedIn Learning
-• Applications of AI for Anomaly Detection – NVIDIA
-• Generative AI with Diffusion Models – NVIDIA
-Languages & Interests
-Languages: English, Hindi, Marathi
-Interests: Chess, Basketball, Tech Exploration, Debates, Geo-politics
+B.Tech in Artificial Intelligence & Data Science · 2023–2027
+Vishwakarma Institute of Technology, Pune · CGPA 9.33/10
+
+Technical Skills
+Programming Languages: Java, Python, C, JavaScript, TypeScript
+Software Development: React, React Native, Node.js, Express.js, Flask, REST APIs, Socket.IO
+Databases & Distributed Systems: PostgreSQL, MySQL, MongoDB, Redis, Apache Kafka
+Computer Science Fundamentals: DSA, OOP, DBMS, OS, Computer Networks, System Design, Design Patterns
+AI & Machine Learning: BERT, Computer Vision, OpenCV, MediaPipe, LLMs, RAG, AI Agents, Prompt Engineering
+DevOps & Engineering Tools: Git, GitHub, GitHub Actions, Docker, Automated Testing, Agile, AWS Fundamentals
+
+Experience
+Navanvesha Foundation · Sponsored Project
+AI Ergonomics & Digital-Wellness Monitoring System
+Python, Flask, React, OpenCV, MediaPipe, MongoDB, JWT
+
+- Developed a real-time ergonomic monitoring system using facial and pose landmark detection to assess posture, screen distance, and digital wellness.
+- Engineered configurable safety rules and temporal persistence logic for posture classification and reduction of transient false alerts.
+- Implemented live video monitoring, wellness analytics, MongoDB telemetry, PDF session reports, and JWT authentication.
+
+
+Technical Projects
+BankFlow – Distributed Banking & Payment Processing Platform (https://github.com/Sidchav5/Banking_System_Service)
+TypeScript, React, Node.js, Express, PostgreSQL, Redis, Apache Kafka, Docker
+
+- Architected a microservices ecosystem across 11 domain services using an API Gateway and database-per-service isolation.
+- Engineered a double-entry ledger with ACID transactions and pessimistic locking (SELECT FOR UPDATE) to prevent race conditions and double-spending.
+- Implemented Saga orchestration with compensating transactions to maintain eventual consistency across inter-bank payments.
+- Integrated Apache Kafka, transactional outbox, and DLQ for resilient and fault-tolerant domain event processing.
+
+AI-Powered Legal Contract Clause Analysis & Community Platform (https://github.com/Sidchav5/College_LawgicAI)
+Python, React, Flask, LegalBERT, Gemini, JWT, MySQL
+
+- Developed a Stacking Ensemble classifier combining XGBoost, LightGBM, Random Forest, Logistic Regression, and a meta-learner, achieving approximately 90% accuracy in contract clause risk classification.
+- Combined LegalBERT contextual embeddings and TF-IDF features, using Stratified K-Fold validation during ensemble training.
+- Engineered a hybrid risk engine integrating rule-based heuristic overrides with Gemini LLM for risk summaries and contract renegotiation suggestions.
+
+SoberFolks – On-Demand Designated Driver Platform (https://github.com/Sidchav5/SoberFolk)
+React Native, Node.js, Express, PostgreSQL, JWT, Google Maps API, Twilio
+
+- Built a cross-platform mobility platform with geohash-based spatial indexing for efficient driver–rider matching and real-time location tracking.
+- Developed secure backend APIs with JWT authentication, OTP verification, RBAC, and ride lifecycle management.
+- Integrated Google Maps APIs for routing, ETA estimation, fare calculation, and multi-passenger booking.
+- Implemented Twilio WhatsApp safety alerts, payment workflows, and application deployment on Render.
+
+
+Leadership Experience
+President, Speaker’s Club, VIT Pune · 2025–2026
+Led 60+ members and organized public speaking workshops, group discussions and debate competitions.
+
+Achievements & Certifications
+
+- Runner-up – Srujana 2.0 Hackathon (2026): Surgical instrument monitoring and inspection using YOLO and visual anomaly detection at Biorad Medisys.
+- Finalist – UBS Campus Hackathon 2025: Selected from 300+ students across the institute.
+- Finalist – GeekVishwa 2.0 (VIIT Pune): Ranked among the top 15 teams.
+- IBM DevOps and Software Engineering – IBM.
+
+
+Publications
+SoberFolks: On-Demand Driver Allocation System for Safe Personal Vehicle Mobility (https://rsisinternational.org/journals/ijrias/view/soberfolks-on-demand-driver-allocation-system-for-safe-personal-vehicle-mobility)
+International Journal of Research and Innovation in Applied Science (IJRIAS) · Apr. 27, 2026
+Development of Image Processing Library in C++ (https://ieeexplore.ieee.org/abstract/document/11390636) · IEEE Xplore · Feb. 24, 2026
+
+Languages
+English, Hindi, Marathi

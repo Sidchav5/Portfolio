@@ -113,7 +113,7 @@ function AchievementsSection({
             className="achievement-badge achievement-badge-link"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`View certificate for ${text}`}
+            aria-label={`${linkLabel} for ${text}`}
           >
             {linkLabel}
           </a>
